@@ -1,8 +1,12 @@
-# 🧑🏾‍💻 Gabryel Januario
+**`Data scientist`**
 
-**`Desenvolvedor`**
+# Olá, eu sou o Gabryel Januario! 👋
 
-Me chamo Gabryel Januario, tenho 21 anos e sou natural de São Paulo. Atualmente, estou cursando Engenharia de Software na faculdade Digital Descomplica. Sou apaixonado por tecnologia e por autoaprimoramento.
+### 🌉 Construindo pontes entre a Engenharia de Software e a Ciência de Dados.
+
+Sou estudante de Engenharia de Software e estagiário de Análise de Dados & Automação, apaixonado por aplicar os princípios de **código limpo, automação e escalabilidade** para resolver problemas complexos no universo dos dados.
+
+Acredito que um modelo de Machine Learning só é tão bom quanto os dados que o alimentam e a infraestrutura que o suporta. Por isso, meu foco está em construir soluções de ponta a ponta que sejam robustas, eficientes e que gerem impacto real.
 
 ---
 
